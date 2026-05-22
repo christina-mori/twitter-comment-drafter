@@ -1,0 +1,7 @@
+name = "twitter-comment-drafter-worker"
+main = "src/index.ts"
+compatibility_date = "2026-05-18"
+
+[vars]
+OPENAI_BASE_URL = "https://api.uniapi.io"
+OPENAI_MODEL = "gpt-5.4"

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Twitter 评论草拟器</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Twitter 评论草拟器</p>
+          <h1>当前帖子</h1>
+        </div>
+        <button id="open-options" class="link-button" type="button">设置</button>
+      </header>
+
+      <section class="status-row">
+        <span id="status-pill" class="status-pill status-idle">准备中</span>
+        <p id="status-copy" class="status-copy">正在检查当前页面…</p>
+      </section>
+
+      <section id="config-banner" class="banner" hidden>
+        <strong>先补设置</strong>
+        <p id="config-copy"></p>
+      </section>
+
+      <section class="summary-block">
+        <div class="summary-head">
+          <p class="summary-label">识别结果</p>
+          <p id="summary-meta" class="summary-meta">未读取</p>
+        </div>
+        <p id="summary-text" class="summary-text">
+          打开一条帖子详情页后，这里会显示主帖摘要。
+        </p>
+      </section>
+
+      <section class="toolbar-row">
+        <label class="toggle-chip" for="visual-toggle">
+          <input id="visual-toggle" type="checkbox" />
+          <span>视觉识别</span>
+        </label>
+        <p class="toolbar-hint">文字太薄时，可以手动让图片 / 视频封面一起参与生成。</p>
+      </section>
+
+      <button id="generate-button" class="primary-button" type="button" disabled>
+        生成 3 条评论
+      </button>
+      <p class="hint-copy">仅生成候选文案，不会自动填充或发布。</p>
+
+      <section id="results-block" class="results-block"></section>
+    </main>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

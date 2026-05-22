@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Twitter 评论草拟器设置</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <p class="eyebrow">Twitter 评论草拟器</p>
+        <h1>插件设置</h1>
+        <p class="subcopy">这里只保存 Worker 地址、门禁卡和出稿偏好。</p>
+      </header>
+
+      <form id="settings-form" class="settings-form">
+        <section class="section-block">
+          <h2>后端连接</h2>
+
+          <label class="field">
+            <span>Backend URL</span>
+            <input id="backend-url" type="url" placeholder="https://your-worker.workers.dev" autocomplete="off" />
+          </label>
+
+          <label class="field">
+            <span>Bearer Secret</span>
+            <input id="bearer-secret" type="password" placeholder="留空则沿用已保存的值" autocomplete="off" />
+          </label>
+
+          <div class="inline-row">
+            <label class="toggle-row" for="remember-secret">
+              <input id="remember-secret" type="checkbox" />
+              <span>Remember this secret</span>
+            </label>
+            <button id="clear-secret" class="secondary-button" type="button">清除已存门禁卡</button>
+          </div>
+
+          <p id="secret-status" class="field-note"></p>
+        </section>
+
+        <section class="section-block">
+          <h2>生成偏好</h2>
+
+          <label class="toggle-row" for="always-question">
+            <input id="always-question" type="checkbox" />
+            <span>Always end with a question</span>
+          </label>
+
+          <fieldset class="tone-group">
+            <legend>语气</legend>
+            <label class="tone-option">
+              <input id="tone-safe" type="radio" name="tone" value="safe" />
+              <span>Safer tone</span>
+            </label>
+            <label class="tone-option">
+              <input id="tone-sharp" type="radio" name="tone" value="sharp" />
+              <span>Sharper tone</span>
+            </label>
+          </fieldset>
+        </section>
+
+        <div class="footer-row">
+          <p id="save-status" class="save-status"></p>
+          <button class="primary-button" type="submit">保存设置</button>
+        </div>
+      </form>
+    </main>
+
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>

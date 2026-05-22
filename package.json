@@ -1,0 +1,15 @@
+{
+  "name": "twitter-comment-drafter",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "extension",
+    "worker"
+  ],
+  "scripts": {
+    "build": "npm.cmd run build -w extension",
+    "build:worker": "npm.cmd run deploy:dry-run -w worker",
+    "check": "npm.cmd run check -w worker",
+    "test": "npm.cmd run test -w worker"
+  }
+}

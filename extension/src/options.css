@@ -1,0 +1,150 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.45;
+  color: #111827;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8fafc;
+  margin: 0;
+}
+
+.page-shell {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 32px 20px 48px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.eyebrow,
+.subcopy,
+.field-note,
+.save-status {
+  color: #64748b;
+  margin: 0;
+}
+
+.eyebrow {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.settings-form {
+  display: grid;
+  gap: 16px;
+}
+
+.section-block {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.section-block h2 {
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.field span,
+.tone-group legend {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+input[type="url"],
+input[type="password"] {
+  appearance: none;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #111827;
+  font: inherit;
+  min-height: 42px;
+  padding: 0 12px;
+  width: 100%;
+}
+
+.inline-row,
+.toggle-row,
+.footer-row {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.toggle-row {
+  color: #0f172a;
+  font-size: 14px;
+  justify-content: flex-start;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #111827;
+}
+
+.field-note {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.tone-group {
+  border: 0;
+  margin: 18px 0 0;
+  padding: 0;
+}
+
+.tone-option {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.primary-button,
+.secondary-button {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  min-height: 42px;
+  padding: 0 16px;
+}
+
+.primary-button {
+  background: #111827;
+  color: #ffffff;
+}
+
+.secondary-button {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.save-status {
+  font-size: 13px;
+}
